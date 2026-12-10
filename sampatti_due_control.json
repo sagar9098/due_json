@@ -1,4 +1,4 @@
 {
-  "is_due": false,
+  "is_due": true,
   "message": "Your payment is pending. Please complete the payment to activate your services..."
 }
